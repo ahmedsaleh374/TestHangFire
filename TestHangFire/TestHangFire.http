@@ -1,0 +1,6 @@
+@TestHangFire_HostAddress = http://localhost:5041
+
+GET {{TestHangFire_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
